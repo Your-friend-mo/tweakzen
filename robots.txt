@@ -29,5 +29,6 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://tweakzen.com/sitemap.xml
-LLMs-Txt: https://tweakzen.com/llms.txt
+LLMs-Txt: https://tweakzen.comee.online/llms.txt
+
+Sitemap: https://tweakzen.comee.online/sitemap.xml

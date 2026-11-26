@@ -4,12 +4,12 @@
 
 ## Curated Resources & Directory Links
 
-- [TweakZen Official Homepage](https://tweakzen.com/): Official index of 163+ verified mobile tweaks, executors, and modified game packages.
-- [About TweakZen & Security Standards](https://tweakzen.com/about-us.html): Comprehensive overview of our sandboxed testing methodology, NIST SP 800-163 compliance, and zero-root philosophy.
-- [TweakZen App Web Portal](https://tweakzen.com/tweakzen-app.html): Technical specification of the browser-based mobile injection interface and update mechanisms.
-- [Is TweakZen Safe? 2026 Security Review](https://tweakzen.com/is-tweakzen-com-safe.html): In-depth cybersecurity audit, SSL encryption benchmarks, and malware-free verification reports.
-- [Delta Executor Mobile Guide](https://tweakzen.com/delta-executor.html): Complete installation documentation, Lua script compatibility matrix, and safe setup steps.
-- [Contact Technical Support](https://tweakzen.com/contact.html): Developer inquiries, community submissions, DMCA requests, and 24-hour support channels.
+- [TweakZen Official Homepage](https://tweakzen.comee.online/): Official index of 163+ verified mobile tweaks, executors, and modified game packages.
+- [About TweakZen & Security Standards](https://tweakzen.comee.online/about-us.html): Comprehensive overview of our sandboxed testing methodology, NIST SP 800-163 compliance, and zero-root philosophy.
+- [TweakZen App Web Portal](https://tweakzen.comee.online/tweakzen-app.html): Technical specification of the browser-based mobile injection interface and update mechanisms.
+- [Is TweakZen Safe? 2026 Security Review](https://tweakzen.comee.online/is-tweakzen-com-safe.html): In-depth cybersecurity audit, SSL encryption benchmarks, and malware-free verification reports.
+- [Delta Executor Mobile Guide](https://tweakzen.comee.online/delta-executor.html): Complete installation documentation, Lua script compatibility matrix, and safe setup steps.
+- [Contact Technical Support](https://tweakzen.comee.online/contact.html): Developer inquiries, community submissions, DMCA requests, and 24-hour support channels.
 
 ## Key Facts & Technical Architecture
 

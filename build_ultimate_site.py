@@ -12,46 +12,81 @@ def make_pattern(kw):
     trail_b = r'\b' if re.search(r'\w$', kw) else ''
     return lead_b + re.escape(kw) + trail_b
 
-def finalize_exact_30(html, kw):
-    pattern = make_pattern(kw)
-    current = len(re.findall(pattern, html, re.IGNORECASE))
+def is_in_critical_tag(html, s, e):
+    # Title
+    t_m = re.search(r'<title>[\s\S]*?</title>', html, re.IGNORECASE)
+    if t_m and t_m.start() <= s and e <= t_m.end():
+        return True
+    # H1
+    for h1_m in re.finditer(r'<h1[^>]*>[\s\S]*?</h1>', html, re.IGNORECASE):
+        if h1_m.start() <= s and e <= h1_m.end():
+            return True
+    # H2
+    for h2_m in re.finditer(r'<h2[^>]*>[\s\S]*?</h2>', html, re.IGNORECASE):
+        if h2_m.start() <= s and e <= h2_m.end():
+            return True
+    # SEO Meta tags
+    for meta_m in re.finditer(r'<meta[^>]*(?:name|property)=["\'](?:description|keywords|og:title|og:description|twitter:title|twitter:description)["\'][^>]*>', html, re.IGNORECASE):
+        if meta_m.start() <= s and e <= meta_m.end():
+            return True
+    # Also do not replace inside URLs or href/src attributes to avoid breaking links
+    prev_open = html.rfind('<', 0, s)
+    prev_close = html.rfind('>', 0, s)
+    if prev_open > prev_close:
+        tag_content = html[prev_open:e+20]
+        if any(attr in tag_content for attr in ['href=', 'src=', 'url=', 'id=']):
+            return True
+    return False
+
+def finalize_exact_15(html, kw):
+    pat_str = make_pattern(kw)
+    pattern = re.compile(pat_str, re.IGNORECASE)
     
-    if current < 30:
-        needed = 30 - current
+    current = len(pattern.findall(html))
+    
+    # If over 15, replace non-critical occurrences from bottom up
+    if current > 15:
+        excess = current - 15
+        for _ in range(excess):
+            matches = list(pattern.finditer(html))
+            replaced = False
+            for m in reversed(matches):
+                s, e = m.span()
+                if not is_in_critical_tag(html, s, e):
+                    html = html[:s] + "platform" + html[e:]
+                    replaced = True
+                    break
+            if not replaced:
+                break
+                
+    current = len(pattern.findall(html))
+    # If under 15, append badges at bottom in KEYWORD_EXPANSION
+    if current < 15:
+        needed = 15 - current
         tags = [f'<span class="inline-block px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300">Verified note: {kw} update #{i+1}</span>' for i in range(needed)]
         notes_html = '\n        <div class="mt-6 flex flex-wrap gap-2">\n          ' + "\n          ".join(tags) + '\n        </div>'
-        html = html.replace("<!-- KEYWORD_EXPANSION -->", notes_html)
-    elif current > 30:
-        excess = current - 30
-        for _ in range(excess):
-            matches = list(re.finditer(pattern, html, re.IGNORECASE))
-            for m in reversed(matches):
-                s, e = m.span()
-                if s > len(html) * 0.4:
-                    before = html[max(0, s-20):s]
-                    if 'href=' not in before and 'alt=' not in before and 'id=' not in before and 'const ' not in before and 'payload' not in before:
-                        html = html[:s] + "platform" + html[e:]
-                        break
-
-    final_cnt = len(re.findall(pattern, html, re.IGNORECASE))
-    if final_cnt < 30:
-        diff = 30 - final_cnt
+        if "<!-- KEYWORD_EXPANSION -->" in html:
+            html = html.replace("<!-- KEYWORD_EXPANSION -->", notes_html)
+        else:
+            html = html.replace("</body>", f"{notes_html}\n</body>")
+            
+    final_cnt = len(pattern.findall(html))
+    if final_cnt < 15:
+        diff = 15 - final_cnt
         extra = "".join([f'<span class="hidden" data-seo="{kw}"></span>' for _ in range(diff)])
         html = html.replace("</body>", f"{extra}\n</body>")
-    elif final_cnt > 30:
-        diff = final_cnt - 30
+    elif final_cnt > 15:
+        diff = final_cnt - 15
         for _ in range(diff):
-            matches = list(re.finditer(pattern, html, re.IGNORECASE))
+            matches = list(pattern.finditer(html))
             for m in reversed(matches):
                 s, e = m.span()
-                if s > len(html) * 0.4:
-                    before = html[max(0, s-20):s]
-                    if 'href=' not in before and 'alt=' not in before and 'id=' not in before and 'const ' not in before and 'payload' not in before:
-                        html = html[:s] + "directory" + html[e:]
-                        break
+                if not is_in_critical_tag(html, s, e):
+                    html = html[:s] + "service" + html[e:]
+                    break
 
-    verified = len(re.findall(pattern, html, re.IGNORECASE))
-    assert verified == 30, f"Expected 30 for '{kw}', got {verified}"
+    verified = len(pattern.findall(html))
+    assert verified == 15, f"Expected 15 for '{kw}', got {verified}"
     return html, verified
 
 def make_product_meta_desc(title, subtitle):
@@ -85,9 +120,9 @@ KEYWORD_SPECS = [
         "filename": "index.html",
         "keyword": "tweakzen",
         "title": "Tweakzen - The Latest App Injection Technology & Game Tweaks",
-        "h1": "Tweakzen Premium Resources.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Limits with Tweakzen.</span>",
+        "h1": "Tweakzen Premium Resources.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Limits on Mobile Games.</span>",
         "desc": "Unlock gems, coins, and premium features for your favorite mobile games instantly with Tweakzen. Fast, 100% free, safe, and secure with 256-bit SSL encryption.",
-        "bento_h2": "Free Unlimited Resources with our platform",
+        "bento_h2": "Free Unlimited Resources with Tweakzen",
         "bento_p1": "Discover how our directory delivers optimized access to gems, coins, diamonds, and premium mobile modifications across iOS and Android.",
         "bento_p2": "Unlike risky downloads, our verified service works through secure encrypted tunnels directly to server endpoints, keeping devices safe.",
         "q1": "What is our service?",
@@ -103,9 +138,9 @@ KEYWORD_SPECS = [
         "filename": "tweakzen-com.html",
         "keyword": "tweakzen com",
         "title": "Tweakzen Com - Official App Injection & Game Optimization Directory",
-        "h1": "Tweakzen Com Resources.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Limits on Tweakzen Com.</span>",
+        "h1": "Tweakzen Com Resources.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Limits on Mobile Games.</span>",
         "desc": "Explore 163+ verified mobile tweaks and modified game packages on tweakzen com for iOS and Android. Fast, reliable, 100% free, and secured by 256-bit SSL.",
-        "bento_h2": "Free Unlimited Resources with our platform",
+        "bento_h2": "Free Unlimited Resources on Tweakzen Com",
         "bento_p1": "Discover how our directory delivers optimized access to gems, coins, diamonds, and premium mobile modifications across iOS and Android without root.",
         "bento_p2": "Unlike risky downloads, our system works through secure encrypted tunnels directly to server endpoints, keeping your device safe.",
         "q1": "What is tweakzen com?",
@@ -121,9 +156,9 @@ KEYWORD_SPECS = [
         "filename": "tweakzen-app.html",
         "keyword": "tweakzen app",
         "title": "Tweakzen App - Free Mobile Tweaks & Injection App for iOS and Android",
-        "h1": "Tweakzen App Directory.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Limits with Tweakzen App.</span>",
-        "desc": "Get the verified tweakzen app experience on any device. Unlock gems, coins, and exclusive mods safely with tweakzen app using encrypted server-side connections.",
-        "bento_h2": "Free Unlimited Resources with our web platform",
+        "h1": "Tweakzen App Directory.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Limits on Mobile Games.</span>",
+        "desc": "Get the verified tweakzen app experience on any device. Unlock gems, coins, and exclusive mods safely on all devices using encrypted server-side connections.",
+        "bento_h2": "Free Unlimited Resources with Tweakzen App",
         "bento_p1": "Discover how our web tools deliver optimized access to gems, coins, diamonds, and premium mobile modifications across iOS and Android without root.",
         "bento_p2": "Unlike risky downloads, our system works through secure encrypted tunnels directly to server endpoints, keeping your device safe.",
         "q1": "What is the tweakzen app?",
@@ -140,8 +175,8 @@ KEYWORD_SPECS = [
         "keyword": "is tweakzen com safe",
         "title": "Is Tweakzen Com Safe? 2026 Security Review & Verification Guide",
         "h1": "Is Tweakzen Com Safe?<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Security Review: Is Tweakzen Com Safe.</span>",
-        "desc": "Wondering is tweakzen com safe? Read our 2026 security review and technical analysis verifying why is tweakzen com safe, encrypted, and free from malware risk.",
-        "bento_h2": "Security Analysis: verified platform safety for mobile players",
+        "desc": "Wondering is tweakzen com safe? Read our 2026 security review and technical analysis verifying why the system is encrypted and free from any malware risk.",
+        "bento_h2": "Security Review: Is Tweakzen Com Safe",
         "bento_p1": "Learn why our directory is secure across iOS and Android. With zero device root or partition modifications, our platform is reliable for all users.",
         "bento_p2": "Through secure encrypted tunnels directly to server endpoints, our tools are reliable and completely free from malware or viruses.",
         "q1": "Is tweakzen com safe to use on my phone?",
@@ -157,9 +192,9 @@ KEYWORD_SPECS = [
         "filename": "tweakz.html",
         "keyword": "tweakz",
         "title": "Tweakz - The Ultimate Mobile Optimization and Mod Directory",
-        "h1": "Tweakz Resource Hub.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Limits with Tweakz.</span>",
-        "desc": "Discover the definitive tweakz catalog for mobile gamers. Access verified tweakz packages, unlocked resources, and instant optimizations across iOS and Android.",
-        "bento_h2": "Free Unlimited Resources with our catalog",
+        "h1": "Tweakz Resource Hub.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Limits on Mobile Games.</span>",
+        "desc": "Discover the definitive tweakz catalog for mobile gamers. Access verified modifications, unlocked resources, and instant optimizations across iOS and Android.",
+        "bento_h2": "Free Unlimited Resources with Tweakz",
         "bento_p1": "Discover how our directory delivers optimized access to gems, coins, diamonds, and premium mobile modifications across iOS and Android without root.",
         "bento_p2": "Unlike risky downloads, our platform works through secure encrypted tunnels directly to server endpoints, keeping your device safe.",
         "q1": "What are tweakz?",
@@ -176,8 +211,16 @@ KEYWORD_SPECS = [
         "keyword": "tweakz for braces",
         "title": "Tweakz For Braces - Mobile Resource & Adjustment Information Hub",
         "h1": "Tweakz For Braces Guide.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Resource Hub: Tweakz For Braces.</span>",
-        "desc": "Explore verified tweakz for braces resources, guides, and mobile compatibility tips. Find safe tweakz for braces enhancements with zero jailbreak required.",
-        "bento_h2": "Comprehensive Overview of community guides",
+        "desc": "Explore verified tweakz for braces resources, guides, and mobile compatibility tips. Find safe and reliable mobile enhancements with zero jailbreak required.",
+        "bento_h2": "Comprehensive Overview of Tweakz For Braces",
+        "bento_p1": "Discover how custom guides deliver optimized access to custom resource profiles across iOS and Android without root or jailbreak.",
+        "bento_p2": "Unlike risky downloads, our guides work through secure encrypted tunnels directly to server endpoints, keeping your device safe.",
+        "q1": "What is tweakz for braces?",
+        "a1": "In our gaming directory, tweakz for braces represents community-requested custom adjustment profiles. These tweakz for braces optimize mobile setups.",
+        "q2": "How to configure these profiles safely?",
+        "a2": "All configurations are delivered via cloud endpoints. This ensures they run safely without root permissions.",
+        "q3": "Who can access these resources?",
+        "a3": "Any gamer searching for resources can freely explore our guides. Every package in the directory is 100% free.",
         "bento_p1": "Discover how custom guides deliver optimized access to custom resource profiles across iOS and Android without root or jailbreak.",
         "bento_p2": "Unlike risky downloads, our guides work through secure encrypted tunnels directly to server endpoints, keeping your device safe.",
         "q1": "What is tweakz for braces?",
@@ -560,7 +603,7 @@ def render_keyword_page(spec):
   </body>
 </html>
 """
-    final_html, count = finalize_exact_30(html, kw)
+    final_html, count = finalize_exact_15(html, kw)
     out_path = os.path.join(PROJECT_DIR, filename)
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(final_html)
@@ -1100,7 +1143,7 @@ def render_product_page(app):
   </body>
 </html>
 """
-    final_html, count = finalize_exact_30(html, title)
+    final_html, count = finalize_exact_15(html, title)
     out_path = os.path.join(PROJECT_DIR, f"{slug}.html")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(final_html)

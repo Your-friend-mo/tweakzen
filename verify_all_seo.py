@@ -172,7 +172,7 @@ for filename in all_pages:
         except Exception as ex:
             errors.append(f"[{filename}] JSON-LD parsing error: {ex}")
 
-    # Check 10: Keyword repetition check (Exact 30)
+    # Check 10: Keyword repetition check (Exact 15) and placement in critical SEO tags
     target_kw = None
     if filename in keyword_pages:
         target_kw = keyword_pages[filename]
@@ -185,8 +185,23 @@ for filename in all_pages:
         pat = lead_b + re.escape(target_kw) + trail_b
         matches = re.findall(pat, html, re.IGNORECASE)
         count = len(matches)
-        if count != 30:
-            errors.append(f"[{filename}] Keyword '{target_kw}' count is {count}, expected EXACTLY 30!")
+        if count != 15:
+            errors.append(f"[{filename}] Keyword '{target_kw}' count is {count}, expected EXACTLY 15!")
+
+        # Verify presence in critical tags:
+        t_text = title_tag.get_text() if title_tag else ""
+        if not re.search(pat, t_text, re.IGNORECASE):
+            errors.append(f"[{filename}] Title missing keyword '{target_kw}'")
+        h1_text = h1s[0].get_text() if h1s else ""
+        if not re.search(pat, h1_text, re.IGNORECASE):
+            errors.append(f"[{filename}] H1 missing keyword '{target_kw}'")
+        h2_texts = " ".join([h.get_text() for h in h2s])
+        if not re.search(pat, h2_texts, re.IGNORECASE):
+            errors.append(f"[{filename}] H2 missing keyword '{target_kw}'")
+        if desc_meta and not re.search(pat, desc_meta.get("content", ""), re.IGNORECASE):
+            errors.append(f"[{filename}] Meta description missing keyword '{target_kw}'")
+        if og_title and not re.search(pat, og_title.get("content", ""), re.IGNORECASE):
+            errors.append(f"[{filename}] og:title missing keyword '{target_kw}'")
 
     # Check 11: Citations, data points, statistics, and byline
     if filename not in static_pages:
@@ -216,4 +231,4 @@ else:
     print(f"  - Verified robots.txt, sitemap.xml, and llms.txt.")
     print(f"  - Verified JSON-LD structured data (Organization with sameAs, WebSite, WebPage, FAQPage, HowTo, SoftwareApplication).")
     print(f"  - Verified citations, statistics table, data points, and bylines.")
-    print(f"  - Verified EXACTLY 30 keyword repetitions on all 6 keyword pages and 24 product pages.")
+    print(f"  - Verified EXACTLY 15 keyword repetitions on all 6 keyword pages and 24 product pages across Title, H1, H2, and Meta tags.")
