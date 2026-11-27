@@ -1,34 +1,17 @@
 User-agent: *
 Allow: /
 
-# Dedicated AI Search & Agent Crawlers
 User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Claude-SearchBot
+User-agent: Google-Extended
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-User-agent: CCBot
-Allow: /
-
-LLMs-Txt: https://tweakzen.comee.online/llms.txt
-
 Sitemap: https://tweakzen.comee.online/sitemap.xml
+# LLMs: https://tweakzen.comee.online/llms.txt

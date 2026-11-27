@@ -163,7 +163,7 @@ window.TWEAKZEN_APPS = [
   },
   {
     slug: "efootball",
-    name: "eFootball™",
+    name: "eFootball\u2122",
     subtitle: "Get Free Coins & GP",
     category: "games",
     rating: "4.9",
@@ -214,5 +214,113 @@ window.TWEAKZEN_APPS = [
     rating: "4.9",
     icon: "https://tweakzen.com/asset/69f711ad4369a-image_2026-05-03_111120575.png",
     payloads: ["3,000 Gems + 5M Gold", "12,000 Gems + 25M Gold", "VIP + Divine Pack"]
+  },
+  {
+    slug: "brawl-stars",
+    name: "Brawl Stars",
+    subtitle: "Get Gems & Brawl Pass",
+    category: "games",
+    rating: "4.9",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/d5/b9/a9d5b9d4-4f5f-a5c1-b501-8e33022ceae5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    payloads: ["2,000 Gems + Brawl Pass Plus", "5,000 Gems + 50,000 Coins", "All Brawlers Hypercharge Pack"]
+  },
+  {
+    slug: "clash-royale",
+    name: "Clash Royale",
+    subtitle: "Get Gems & Gold",
+    category: "games",
+    rating: "4.8",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/82/9e/a7/829ea73c-c333-1953-f5fb-c16ea2ed80e3/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    payloads: ["14,000 Gems + Pass Royale", "500,000 Gold + Wild Cards", "Evolution Shard Bundle"]
+  },
+  {
+    slug: "clash-of-clans",
+    name: "Clash of Clans",
+    subtitle: "Get Gems, Gold & Elixir",
+    category: "games",
+    rating: "4.9",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/a1/b9/01a1b9e9-7dd8-8978-8379-0f08843ae829/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    payloads: ["14,000 Gems + Gold Pass", "50M Gold + 50M Elixir", "1M Dark Elixir + Hero Books"]
+  },
+  {
+    slug: "free-fire",
+    name: "Free Fire",
+    subtitle: "Get Diamonds & Skins",
+    category: "games",
+    rating: "4.9",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/16/6b/ef166bba-1d69-85f5-ed84-6b7c6e73b55c/AppIcon-1788350393-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    payloads: ["5,600 Diamonds + Booyah Pass", "11,200 Diamonds + Evo Gun", "21,800 Diamonds Bundle"]
+  },
+  {
+    slug: "pubg-mobile",
+    name: "PUBG Mobile",
+    subtitle: "Get UC & Royale Pass",
+    category: "games",
+    rating: "4.8",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1a/dc/0c1adcc0-b63f-6bdb-3cba-d74161aad06a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    payloads: ["8,100 UC + Royale Pass Elite", "16,200 UC + X-Suit Pack", "32,400 UC Ultimate Pack"]
+  },
+  {
+    slug: "genshin-impact",
+    name: "Genshin Impact",
+    subtitle: "Get Primogems & Crystals",
+    category: "games",
+    rating: "4.9",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/9e/b1/159eb1a7-fc58-2b43-b330-c5e619a77e2d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    payloads: ["6,480 Genesis Crystals", "12,960 Primogems + Welkin", "50 Intertwined Fate Pack"]
+  },
+  {
+    slug: "minecraft",
+    name: "Minecraft",
+    subtitle: "Get Minecoins & Add-ons",
+    category: "games",
+    rating: "4.9",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/a7/be/fba7bef5-248f-e255-da11-dd06a30e3828/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/512x512bb.jpg",
+    payloads: ["3,500 Minecoins", "8,800 Minecoins + Realms Plus", "RTX Shader & Mod Pack"]
+  },
+  {
+    slug: "stumble-guys",
+    name: "Stumble Guys",
+    subtitle: "Get Gems & Stumble Tokens",
+    category: "games",
+    rating: "4.8",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/37/b9/1237b998-08b7-605f-f41d-f336b33e712f/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
+    payloads: ["5,000 Gems + Stumble Pass", "15,000 Gems + 500 Tokens", "Mythic & Special Skins"]
+  },
+  {
+    slug: "mobile-legends",
+    name: "Mobile Legends",
+    subtitle: "Get Diamonds & Starlight",
+    category: "games",
+    rating: "4.8",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/2c/17/112c17b5-3220-e5c5-85a5-437ee5a14b6c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    payloads: ["5,000 Diamonds + Starlight", "10,000 Diamonds + Collector", "All Emblems & Skin Trial"]
+  },
+  {
+    slug: "royal-match",
+    name: "Royal Match",
+    subtitle: "Get Coins & Unlimited Lives",
+    category: "games",
+    rating: "4.9",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/6f/a9/b76fa99c-73e0-dad3-d93a-d08caf5427d5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    payloads: ["50,000 Coins + Boosters", "150,000 Coins + Royal Pass", "Unlimited Lives Pack"]
+  },
+  {
+    slug: "honkai-star-rail",
+    name: "Honkai: Star Rail",
+    subtitle: "Get Stellar Jade & Pass",
+    category: "games",
+    rating: "4.9",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/19/0a/b9190ac1-9dfc-6d88-5ac4-96dd4e6d6ff4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    payloads: ["6,480 Oneiric Shards", "12,960 Stellar Jade + Pass", "50 Star Rail Special Passes"]
+  },
+  {
+    slug: "gta-san-andreas",
+    name: "GTA San Andreas",
+    subtitle: "Unlimited Money & Cleo Mods",
+    category: "games",
+    rating: "4.8",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/02/f2/c002f295-cf73-0278-8e73-d8d1f9e7a9af/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+    payloads: ["Full Cleo Mod Menu", "Unlimited Money + Weapons", "HD Graphics Remaster Pack"]
   }
 ];

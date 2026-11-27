@@ -5,6 +5,7 @@ import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 
 PROJECT_DIR = r"c:\Users\m\Documents\tweakzen"
+SITE_URL = "https://tweakzen.comee.online"
 
 with open(os.path.join(PROJECT_DIR, "data", "apps.json"), "r", encoding="utf-8") as f:
     apps = json.load(f)
@@ -16,7 +17,12 @@ keyword_pages = {
     "tweakzen-app.html": "tweakzen app",
     "is-tweakzen-com-safe.html": "is tweakzen com safe",
     "tweakz.html": "tweakz",
-    "tweakz-for-braces.html": "tweakz for braces"
+    "tweakz-for-braces.html": "tweakz for braces",
+    "tweakzen-ios.html": "tweakzen ios",
+    "tweakzen-android.html": "tweakzen android",
+    "tweakzen-download.html": "tweakzen download",
+    "tweakzen-games.html": "tweakzen games",
+    "tweakzen-mods.html": "tweakzen mods"
 }
 
 product_pages = {f"{a['slug']}.html": a["name"] for a in apps}
@@ -52,7 +58,7 @@ llms_path = os.path.join(PROJECT_DIR, "llms.txt")
 assert os.path.exists(llms_path), "llms.txt missing!"
 with open(llms_path, "r", encoding="utf-8") as f:
     llms_txt = f.read()
-assert "https://tweakzen.com" in llms_txt, "llms.txt missing URL declarations!"
+assert f"{SITE_URL}" in llms_txt, "llms.txt missing URL declarations!"
 print("[PASS] llms.txt is valid with curated markdown architecture.")
 
 # 3. Verify sitemap.xml
@@ -63,7 +69,7 @@ root = tree.getroot()
 sitemap_urls = [elem.text for elem in root.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
 print(f"[PASS] sitemap.xml contains {len(sitemap_urls)} URLs.")
 for p in all_pages:
-    expected_url = f"https://tweakzen.com/{p}"
+    expected_url = f"{SITE_URL}/{p}"
     if expected_url not in sitemap_urls:
         errors.append(f"sitemap.xml missing URL: {expected_url}")
 
@@ -135,7 +141,7 @@ for filename in all_pages:
         errors.append(f"[{filename}] Missing canonical URL!")
     else:
         href = canonical["href"]
-        expected_canonical = f"https://tweakzen.com/{filename}"
+        expected_canonical = f"{SITE_URL}/{filename}"
         if href != expected_canonical:
             errors.append(f"[{filename}] Canonical URL mismatch: expected {expected_canonical}, got {href}")
 
@@ -165,6 +171,8 @@ for filename in all_pages:
                 errors.append(f"[{filename}] Schema missing WebSite")
             if "WebPage" not in types:
                 errors.append(f"[{filename}] Schema missing WebPage")
+            if "BreadcrumbList" not in types:
+                errors.append(f"[{filename}] Schema missing BreadcrumbList")
             # Verify sameAs in Organization
             org = next((item for item in graph if item.get("@type") == "Organization"), None)
             if not org or "sameAs" not in org or len(org["sameAs"]) == 0:
@@ -183,10 +191,17 @@ for filename in all_pages:
         lead_b = r'\b' if re.match(r'^\w', target_kw) else ''
         trail_b = r'\b' if re.search(r'\w$', target_kw) else ''
         pat = lead_b + re.escape(target_kw) + trail_b
-        matches = re.findall(pat, html, re.IGNORECASE)
-        count = len(matches)
-        if count != 15:
-            errors.append(f"[{filename}] Keyword '{target_kw}' count is {count}, expected EXACTLY 15!")
+
+        soup_vis = BeautifulSoup(html, "html.parser")
+        for tag in soup_vis(["script", "style"]):
+            tag.decompose()
+        vis_text = soup_vis.body.get_text(" ", strip=True) if soup_vis.body else soup_vis.get_text(" ", strip=True)
+        total_words = len(re.findall(r'\b\w+\b', vis_text))
+        kw_vis = len(re.findall(pat, vis_text, re.IGNORECASE))
+        kw_word_len = max(1, len(re.findall(r'\b\w+\b', target_kw)))
+        density = (kw_vis * kw_word_len / total_words * 100.0) if total_words > 0 else 0.0
+        if not (1.80 <= density <= 2.25):
+            errors.append(f"[{filename}] Keyword '{target_kw}' density is {density:.2f}% ({kw_vis}x / {total_words} words), expected ~2.0% (1.80%-2.25%)!")
 
         # Verify presence in critical tags:
         t_text = title_tag.get_text() if title_tag else ""
