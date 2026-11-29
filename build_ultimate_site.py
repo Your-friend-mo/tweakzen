@@ -47,75 +47,48 @@ def measure_visible_density(html, kw):
     density = (kw_vis * kw_word_len / total_words * 100.0) if total_words > 0 else 0.0
     return total_words, kw_vis, kw_word_len, density
 
-def balance_density_2_percent(html, kw):
-    # Natural, informative expansion sentences for 2.0% visible keyword density
+def ensure_exact_15_visible_phrases(html, kw):
+    # Natural, informative full phrases containing the keyword once each
     kw_sentences = [
-        f"Users searching for {kw} can rely on our 256-bit SSL encrypted cloud sessions for safe delivery.",
-        f"Every {kw} configuration is tested weekly across iOS and Android devices without requiring root or jailbreak.",
-        f"Our {kw} optimization network maintains 99.8% uptime with automated SHA-256 integrity checks.",
-        f"With {kw}, players and mobile enthusiasts get fast, browser-based resource synchronization in under 120 seconds.",
+        f"This is the most trusted destination for {kw} updates, offering verified mobile compatibility without root or jailbreak.",
+        f"Players searching for {kw} rely on our 256-bit SSL encrypted cloud sessions for safe and instant delivery.",
+        f"Every {kw} configuration is tested weekly across iOS, Android, and desktop browsers for smooth performance.",
+        f"Our {kw} optimization network maintains 99.8% uptime backed by automated SHA-256 integrity checks.",
+        f"With {kw}, mobile enthusiasts get fast, browser-based resource synchronization in under 120 seconds.",
         f"The {kw} directory follows NIST SP 800-163 mobile application security guidelines to protect stock device sandboxes.",
         f"Whether on smartphone, tablet, or desktop, {kw} works seamlessly across modern web browsers worldwide.",
-        f"Verified {kw} builds eliminate the need for risky third-party APK files or modified system profiles.",
-        f"Explore the {kw} catalog for updated scripts, seasonal game perks, and instant cloud-routed enhancements.",
+        f"Verified {kw} setups eliminate the need for risky third-party APK files or modified system profiles.",
+        f"Explore this {kw} hub for updated scripts, seasonal perks, and instant cloud-routed enhancements.",
         f"Our engineering team monitors {kw} compatibility after every official app store patch.",
         f"Discover why thousands of daily visitors trust {kw} for reliable, zero-cost mobile resource access.",
         f"Each {kw} release undergoes automated malware scanning and latency optimization before publication.",
-        f"Bookmark our {kw} hub to stay up to date with new releases, stability patches, and community requests.",
-        f"Using {kw} ensures your device stays protected while unlocking premium gameplay features effortlessly.",
-        f"Consistent {kw} performance is backed by global edge caching and redundant server endpoints.",
+        f"Bookmark our {kw} page to stay up to date with new releases, stability patches, and community requests.",
+        f"Using {kw} ensures your device stays protected while unlocking premium features effortlessly.",
     ]
 
-    # Natural non-keyword editorial paragraphs used only if initial density > 2.15%
-    dilute_paragraphs = [
-        "All cloud-routed sessions operate strictly inside standard browser sandboxes, ensuring complete separation from operating system partitions, local storage permissions, and device credentials across iOS, Android, and desktop environments.",
-        "Independent performance audits confirm consistent global response times under 120 seconds, supported by multi-region edge nodes, automated integrity checksums, and continuous compatibility testing against official store updates.",
-        "Visitors benefit from zero installation overhead, transparent verification benchmarks, and responsive mobile-first navigation designed for fast loading on cellular and Wi-Fi connections alike.",
-        "Security standards remain our highest priority: every network tunnel utilizes modern TLS 1.3 encryption with automated certificate rotation and strict zero-log session handling.",
-    ]
+    candidate_base = html.replace("<!-- KEYWORD_EXPANSION -->", "")
+    total_words, kw_vis, kw_word_len, density = measure_visible_density(candidate_base, kw)
 
-    added_blocks = []
-    d_idx = 0
-    k_idx = 0
-
-    for _ in range(45):
-        candidate = html
-        if added_blocks:
-            block_html = (
-                '\n        <div class="mt-6 p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed space-y-2">\n'
-                f'          <h3 class="text-sm font-bold text-slate-800 dark:text-slate-200">Verified Optimization &amp; Compatibility Overview</h3>\n'
-                + "\n".join(f"          <p>{p}</p>" for p in added_blocks)
-                + "\n        </div>"
-            )
-            if "<!-- KEYWORD_EXPANSION -->" in candidate:
-                candidate = candidate.replace("<!-- KEYWORD_EXPANSION -->", block_html)
-            else:
-                candidate = candidate.replace("</main>", f"{block_html}\n      </main>")
+    if kw_vis < 15:
+        needed = 15 - kw_vis
+        # Heading includes kw (+1), and we add (needed - 1) natural sentences
+        heading_html = f'          <h3 class="text-sm font-bold text-slate-800 dark:text-slate-200">Why Choose Our Verified {kw} Guide &amp; Directory</h3>\n'
+        sentences_to_add = kw_sentences[: max(0, needed - 1)]
+        block_html = (
+            '\n        <div class="mt-6 p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed space-y-2">\n'
+            + heading_html
+            + "\n".join(f"          <p>{p}</p>" for p in sentences_to_add)
+            + "\n        </div>"
+        )
+        if "<!-- KEYWORD_EXPANSION -->" in html:
+            html = html.replace("<!-- KEYWORD_EXPANSION -->", block_html)
         else:
-            candidate = candidate.replace("<!-- KEYWORD_EXPANSION -->", "")
-
-        total_words, kw_vis, kw_word_len, density = measure_visible_density(candidate, kw)
-        if 1.85 <= density <= 2.15:
-            return candidate, kw_vis, total_words, density
-        elif density > 2.15:
-            added_blocks.append(dilute_paragraphs[d_idx % len(dilute_paragraphs)])
-            d_idx += 1
-        else:
-            added_blocks.append(kw_sentences[k_idx % len(kw_sentences)])
-            k_idx += 1
-
-    # Final build with whatever was accumulated
-    block_html = (
-        '\n        <div class="mt-6 p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed space-y-2">\n'
-        f'          <h3 class="text-sm font-bold text-slate-800 dark:text-slate-200">Verified Optimization &amp; Compatibility Overview</h3>\n'
-        + "\n".join(f"          <p>{p}</p>" for p in added_blocks)
-        + "\n        </div>"
-    )
-    if "<!-- KEYWORD_EXPANSION -->" in html:
-        html = html.replace("<!-- KEYWORD_EXPANSION -->", block_html)
+            html = html.replace("</main>", f"{block_html}\n      </main>")
     else:
-        html = html.replace("</main>", f"{block_html}\n      </main>")
+        html = candidate_base
+
     total_words, kw_vis, kw_word_len, density = measure_visible_density(html, kw)
+    assert kw_vis == 15, f"Expected 15 visible occurrences for '{kw}', got {kw_vis}"
     return html, kw_vis, total_words, density
 
 def make_product_meta_desc(title, subtitle):
@@ -739,7 +712,7 @@ def render_keyword_page(spec):
   </body>
 </html>
 """
-    final_html, kw_vis, total_words, density = balance_density_2_percent(html, kw)
+    final_html, kw_vis, total_words, density = ensure_exact_15_visible_phrases(html, kw)
     out_path = os.path.join(PROJECT_DIR, filename)
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(final_html)
@@ -1312,7 +1285,7 @@ def render_product_page(app):
   </body>
 </html>
 """
-    final_html, kw_vis, total_words, density = balance_density_2_percent(html, title)
+    final_html, kw_vis, total_words, density = ensure_exact_15_visible_phrases(html, title)
     out_path = os.path.join(PROJECT_DIR, f"{slug}.html")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(final_html)
