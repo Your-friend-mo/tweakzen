@@ -1,18 +1,10 @@
 # TweakZen - Mobile Resource Optimization & Verified Game Tweaks
 > Official URL: https://tweakzen.comee.online/
 
-## Core Keyword Hubs
+## Main Pages
 - [Tweakzen Home](https://tweakzen.comee.online/index.html)
-- [Tweakzen Com](https://tweakzen.comee.online/tweakzen-com.html)
-- [Tweakzen App](https://tweakzen.comee.online/tweakzen-app.html)
-- [Is Tweakzen Com Safe?](https://tweakzen.comee.online/is-tweakzen-com-safe.html)
-- [Tweakz](https://tweakzen.comee.online/tweakz.html)
-- [Tweakz For Braces](https://tweakzen.comee.online/tweakz-for-braces.html)
-- [Tweakzen iOS](https://tweakzen.comee.online/tweakzen-ios.html)
-- [Tweakzen Android](https://tweakzen.comee.online/tweakzen-android.html)
-- [Tweakzen Download](https://tweakzen.comee.online/tweakzen-download.html)
-- [Tweakzen Games](https://tweakzen.comee.online/tweakzen-games.html)
-- [Tweakzen Mods](https://tweakzen.comee.online/tweakzen-mods.html)
+- [About Us](https://tweakzen.comee.online/about-us.html)
+- [Contact](https://tweakzen.comee.online/contact.html)
 
 ## Games & Apps Catalog (36 Verified Titles)
 - [Delta Executor](https://tweakzen.comee.online/delta-executor.html): Import Latest Delta Executor

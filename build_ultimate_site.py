@@ -135,188 +135,165 @@ KEYWORD_SPECS = [
         "a3": "Yes, Apple iOS, Google Android, and Desktop PC browsers are fully supported, making it accessible everywhere.",
         "q4": "Are updates regularly released?",
         "a4": "Our engineering team updates all scripts weekly to maintain 100% compatibility with official app store releases."
-    },
-    {
-        "filename": "tweakzen-com.html",
-        "keyword": "tweakzen com",
-        "title": "Tweakzen Com - Official App Injection & Game Optimization Directory",
-        "h1": "Tweakzen Com Resources.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Limits on Mobile Games.</span>",
-        "desc": "Explore 163+ verified mobile tweaks and modified game packages on tweakzen com for iOS and Android. Fast, reliable, 100% free, and secured by 256-bit SSL.",
-        "bento_h2": "Free Unlimited Resources on Tweakzen Com",
-        "bento_p1": "Discover how our directory delivers optimized access to gems, coins, diamonds, and premium mobile modifications across iOS and Android without root.",
-        "bento_p2": "Unlike risky downloads, our system works through secure encrypted tunnels directly to server endpoints, keeping your device safe.",
-        "q1": "What is tweakzen com?",
-        "a1": "Tweakzen com is the official web portal offering free game resource enhancements and executor tools. On tweakzen com, users find verified packages.",
-        "q2": "Why choose our portal?",
-        "a2": "Thousands of gamers choose our portal because it delivers instant resource updates without root or jailbreak.",
-        "q3": "How to access the platform?",
-        "a3": "You can visit the platform on any mobile or desktop browser. The platform is optimized for fast loading and smooth navigation.",
-        "q4": "Is the platform free?",
-        "a4": "Yes, our directory is 100% free for all gamers worldwide."
-    },
-    {
-        "filename": "tweakzen-app.html",
-        "keyword": "tweakzen app",
-        "title": "Tweakzen App - Free Mobile Tweaks & Injection App for iOS and Android",
-        "h1": "Tweakzen App Directory.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Limits on Mobile Games.</span>",
-        "desc": "Get the verified tweakzen app experience on any device. Unlock gems, coins, and exclusive mods safely on all devices using encrypted server-side connections.",
-        "bento_h2": "Free Unlimited Resources with Tweakzen App",
-        "bento_p1": "Discover how our web tools deliver optimized access to gems, coins, diamonds, and premium mobile modifications across iOS and Android without root.",
-        "bento_p2": "Unlike risky downloads, our system works through secure encrypted tunnels directly to server endpoints, keeping your device safe.",
-        "q1": "What is the tweakzen app?",
-        "a1": "The tweakzen app is a modern web application providing instant game resource enhancements. The tweakzen app requires no APK downloads or risky installs.",
-        "q2": "Does the system need jailbreak?",
-        "a2": "No, our system works on stock iOS and Android without any device rooting. It keeps your device completely safe.",
-        "q3": "How do I use the tools?",
-        "a3": "Simply open our directory on your phone, choose your title, select your payload, and let the system handle the connection.",
-        "q4": "Can I request new titles?",
-        "a4": "Yes, our community submission portal lets gamers request new mobile titles each week."
-    },
-    {
-        "filename": "is-tweakzen-com-safe.html",
-        "keyword": "is tweakzen com safe",
-        "title": "Is Tweakzen Com Safe? 2026 Security Review & Verification Guide",
-        "h1": "Is Tweakzen Com Safe?<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Security Review: Is Tweakzen Com Safe.</span>",
-        "desc": "Wondering is tweakzen com safe? Read our 2026 security review and technical analysis verifying why the system is encrypted and free from any malware risk.",
-        "bento_h2": "Security Review: Is Tweakzen Com Safe",
-        "bento_p1": "Learn why our directory is secure across iOS and Android. With zero device root or partition modifications, our platform is reliable for all users.",
-        "bento_p2": "Through secure encrypted tunnels directly to server endpoints, our tools are reliable and completely free from malware or viruses.",
-        "q1": "Is tweakzen com safe to use on my phone?",
-        "a1": "Yes, is tweakzen com safe is confirmed by our multi-tier server architecture. Because no untrusted binaries are downloaded, is tweakzen com safe for all.",
-        "q2": "Why is the system secure without jailbreak?",
-        "a2": "Stock device sandbox environments are fully preserved. That is why our tools are reliable for both Apple iOS and Google Android users.",
-        "q3": "Are users protected from account bans?",
-        "a3": "All connections utilize encrypted proxy tunnels mimicking normal user actions. Therefore accounts remain protected and secure.",
-        "q4": "Are the downloads verified and clean?",
-        "a4": "Every single resource package passes automated antivirus scans, confirming our verified standards for long-term gaming."
-    },
-    {
-        "filename": "tweakz.html",
-        "keyword": "tweakz",
-        "title": "Tweakz - The Ultimate Mobile Optimization and Mod Directory",
-        "h1": "Tweakz Resource Hub.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Limits on Mobile Games.</span>",
-        "desc": "Discover the definitive tweakz catalog for mobile gamers. Access verified modifications, unlocked resources, and instant optimizations across iOS and Android.",
-        "bento_h2": "Free Unlimited Resources with Tweakz",
-        "bento_p1": "Discover how our directory delivers optimized access to gems, coins, diamonds, and premium mobile modifications across iOS and Android without root.",
-        "bento_p2": "Unlike risky downloads, our platform works through secure encrypted tunnels directly to server endpoints, keeping your device safe.",
-        "q1": "What are tweakz?",
-        "a1": "The term tweakz refers to custom resource configurations and client-side performance scripts. Our platform delivers verified tweakz packages globally.",
-        "q2": "How do these tools improve gameplay?",
-        "a2": "Mobile gamers use these tools to bypass tedious grinding and unlock premium game items. They provide instant progress without cost.",
-        "q3": "Are these modifications safe for standard smartphones?",
-        "a3": "Yes, each modification is engineered to operate without system modifications or root permissions.",
-        "q4": "How often are new updates released?",
-        "a4": "We publish updated builds every week to ensure ongoing compatibility with game patches."
-    },
-    {
-        "filename": "tweakz-for-braces.html",
-        "keyword": "tweakz for braces",
-        "title": "Tweakz For Braces - Mobile Resource & Adjustment Information Hub",
-        "h1": "Tweakz For Braces Guide.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Resource Hub: Tweakz For Braces.</span>",
-        "desc": "Explore verified tweakz for braces resources, guides, and mobile compatibility tips. Find safe and reliable mobile enhancements with zero jailbreak required.",
-        "bento_h2": "Comprehensive Overview of Tweakz For Braces",
-        "bento_p1": "Discover how custom guides deliver optimized access to custom resource profiles across iOS and Android without root or jailbreak.",
-        "bento_p2": "Unlike risky downloads, our guides work through secure encrypted tunnels directly to server endpoints, keeping your device safe.",
-        "q1": "What is tweakz for braces?",
-        "a1": "In our gaming directory, tweakz for braces represents community-requested custom adjustment profiles. These tweakz for braces optimize mobile setups.",
-        "q2": "How to configure these profiles safely?",
-        "a2": "All configurations are delivered via cloud endpoints. This ensures they run safely without root permissions.",
-        "q3": "Who can access these resources?",
-        "a3": "Any gamer searching for resources can freely explore our guides. Every package in the directory is 100% free.",
-        "q4": "Are these resources regularly maintained?",
-        "a4": "Yes, our engineers frequently review all packages to provide accurate information and verified files."
-    },
-    {
-        "filename": "tweakzen-ios.html",
-        "keyword": "tweakzen ios",
-        "title": "Tweakzen iOS - No-Jailbreak iPhone & iPad Tweaks Directory",
-        "h1": "Tweakzen iOS Directory.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">No Jailbreak Required.</span>",
-        "desc": "Explore verified tweakzen ios tweaks, modded apps, and game resource packages for iPhone and iPad. Zero jailbreak required, 100% free, and SSL secured.",
-        "bento_h2": "Verified Mobile Tweaks with Tweakzen iOS",
-        "bento_p1": "Discover how tweakzen ios delivers optimized access to game resources, gems, and premium features across iPhone and iPad without jailbreaking.",
-        "bento_p2": "Unlike risky IPA sideloads, our cloud-routed sessions keep your Apple iOS sandbox intact and protected by 256-bit SSL.",
-        "q1": "Does tweakzen ios require a jailbroken iPhone?",
-        "a1": "No, tweakzen ios operates entirely through standard Safari and mobile web browsers without any device jailbreak or Apple ID risk.",
-        "q2": "Which iOS versions are supported?",
-        "a2": "All modern iPhone and iPad devices running iOS 12 through iOS 19 are fully compatible with our cloud delivery tunnels.",
-        "q3": "Are Apple App Store updates supported?",
-        "a3": "Yes, our team updates every iOS configuration weekly to stay compatible with the latest App Store game patches.",
-        "q4": "Is tweakzen ios free to use?",
-        "a4": "Yes, browsing and activating packages on our iOS portal is 100% free for all players."
-    },
-    {
-        "filename": "tweakzen-android.html",
-        "keyword": "tweakzen android",
-        "title": "Tweakzen Android - Safe No-Root APK Tweaks & Game Resources",
-        "h1": "Tweakzen Android Hub.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Zero Root Required.</span>",
-        "desc": "Discover verified tweakzen android tweaks, unlocked game resources, and mobile mods with no root required. Fast, free, and secured by 256-bit SSL tunnels.",
-        "bento_h2": "Fast Game Optimizations on Tweakzen Android",
-        "bento_p1": "Explore how tweakzen android provides instant access to coins, diamonds, and premium enhancements across Android phones and tablets.",
-        "bento_p2": "By avoiding untrusted third-party APK binaries, our encrypted cloud sessions keep your Android system partition completely safe.",
-        "q1": "Do I need root access for tweakzen android?",
-        "a1": "No, tweakzen android works on stock Android devices without bootloader unlocking or root permissions.",
-        "q2": "Can I use it on Android tablets and emulators?",
-        "a2": "Yes, Android smartphones, tablets, and desktop Android emulators work smoothly through any modern browser.",
-        "q3": "Are packages scanned for malware?",
-        "a3": "Every package indexed in our Android directory passes automated SHA-256 and antivirus verification checks.",
-        "q4": "How fast is resource delivery?",
-        "a4": "Most Android cloud sessions complete verification and synchronization in under 120 seconds."
-    },
-    {
-        "filename": "tweakzen-download.html",
-        "keyword": "tweakzen download",
-        "title": "Tweakzen Download - Verified Cloud Packages & Mobile Tweaks",
-        "h1": "Tweakzen Download Portal.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Instant Cloud Access.</span>",
-        "desc": "Safe tweakzen download portal for verified mobile game tweaks, executors, and resource packs. Fast cloud delivery on iOS and Android with zero root.",
-        "bento_h2": "Safe Cloud Access via Tweakzen Download",
-        "bento_p1": "Use our tweakzen download hub to access verified game tweaks, executors, and resource bundles without risky file installers.",
-        "bento_p2": "Every session connects directly over 256-bit TLS 1.3 encrypted endpoints for fast, reliable, cross-device compatibility.",
-        "q1": "How does tweakzen download work?",
-        "a1": "Our tweakzen download system uses direct cloud synchronization instead of heavy local installers, keeping your phone storage clean.",
-        "q2": "Is it safe for iOS and Android?",
-        "a2": "Yes, all packages are sandboxed and verified against NIST SP 800-163 mobile security standards.",
-        "q3": "Do I need to pay for access?",
-        "a3": "No, every resource package in our directory is 100% free for mobile and desktop users.",
-        "q4": "How often are builds refreshed?",
-        "a4": "Our engineers refresh builds weekly to guarantee smooth compatibility with official game releases."
-    },
-    {
-        "filename": "tweakzen-games.html",
-        "keyword": "tweakzen games",
-        "title": "Tweakzen Games - 36+ Top Mobile Games, Resources & Tweaks",
-        "h1": "Tweakzen Games Catalog.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">36+ Popular Titles.</span>",
-        "desc": "Browse the top tweakzen games catalog featuring Brawl Stars, Monopoly GO, Pokemon GO, Free Fire, and Roblox tweaks. Free, verified, and SSL encrypted.",
-        "bento_h2": "Top Trending Titles on Tweakzen Games",
-        "bento_p1": "Discover the full tweakzen games library including action, strategy, battle royale, RPG, and casual puzzle favorites.",
-        "bento_p2": "From Brawl Stars and Clash Royale to Roblox and Genshin Impact, every title is verified for fast, no-root resource delivery.",
-        "q1": "Which titles are featured in tweakzen games?",
-        "a1": "The tweakzen games catalog includes 36+ popular titles such as Brawl Stars, Monopoly GO, Free Fire, PUBG Mobile, and Pokemon GO.",
-        "q2": "Are new games added regularly?",
-        "a2": "Yes, our team adds trending mobile games every week based on community requests and player demand.",
-        "q3": "Can I search for a specific game?",
-        "a3": "Yes, our instant smart search bar supports partial words, typos, and international characters across all pages.",
-        "q4": "Do game tweaks work on both iOS and Android?",
-        "a4": "Yes, every game page supports iOS, Android, and Desktop browsers with 256-bit SSL protection."
-    },
-    {
-        "filename": "tweakzen-mods.html",
-        "keyword": "tweakzen mods",
-        "title": "Tweakzen Mods - Safe Mobile Game Mods & Resource Packs 2026",
-        "h1": "Tweakzen Mods Hub.<br/><span class=\"bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent\">Verified &amp; SSL Secured.</span>",
-        "desc": "Access verified tweakzen mods for popular iOS and Android titles. Unlock premium features, coins, and gems safely through encrypted cloud injection.",
-        "bento_h2": "Verified Enhancements with Tweakzen Mods",
-        "bento_p1": "Explore how tweakzen mods deliver safe, reliable game enhancements, unlocked skins, and resource packs without root or jailbreak.",
-        "bento_p2": "Each module is verified with SHA-256 integrity checks and routed through isolated cloud endpoints for maximum account safety.",
-        "q1": "What are tweakzen mods?",
-        "a1": "The tweakzen mods collection offers cloud-verified gameplay enhancements, executors, and resource packs for top mobile titles.",
-        "q2": "Are tweakzen mods safe for my main device?",
-        "a2": "Yes, because nothing modifies your device OS partition, stock sandboxes remain 100% intact and secure.",
-        "q3": "Which categories are available?",
-        "a3": "You can filter across Games, Apps, and Roblox executors using our interactive category tabs.",
-        "q4": "How long does activation take?",
-        "a4": "Cloud activation typically completes within 2 to 5 minutes with instant status feedback."
     }
 ]
+
+def apply_homepage_keywords(html):
+    pools = {
+        "tweakzen": [
+            "This is the most trusted website for tweakzen game tweaks, offering verified mobile compatibility without root or jailbreak.",
+            "Players searching for tweakzen rely on our 256-bit SSL encrypted cloud sessions for safe and instant delivery.",
+            "Every tweakzen configuration is tested weekly across iOS, Android, and desktop browsers for smooth performance.",
+            "Our tweakzen optimization network maintains 99.8% uptime backed by automated SHA-256 integrity checks.",
+            "With tweakzen, mobile enthusiasts get fast, browser-based resource synchronization in under 120 seconds.",
+            "The tweakzen directory follows NIST SP 800-163 mobile application security guidelines to protect stock device sandboxes.",
+            "Whether on smartphone, tablet, or desktop, tweakzen works seamlessly across modern web browsers worldwide.",
+            "Verified tweakzen setups eliminate the need for risky third-party APK files or modified system profiles.",
+            "Explore this tweakzen hub for updated scripts, seasonal perks, and instant cloud-routed enhancements.",
+            "Our engineering team monitors tweakzen compatibility after every official app store patch.",
+            "Discover why thousands of daily visitors trust tweakzen for reliable, zero-cost mobile resource access.",
+            "Bookmark tweakzen to stay up to date with new releases, stability patches, and community requests.",
+        ],
+        "tweakzen com": [
+            "Visit tweakzen com whenever you want fast access to verified mobile game tweaks and resource packs.",
+            "Many gamers search for tweakzen com because the portal works directly in your browser with zero downloads.",
+            "On tweakzen com, every listed package goes through automated security checks before going live.",
+            "The team behind tweakzen com updates popular titles weekly to stay compatible with official store patches.",
+            "Using tweakzen com on iPhone or Android requires no jailbreak, no root access, and no risky installers.",
+            "Everything on tweakzen com is organized into clean categories so you can find your favorite game in seconds.",
+            "From Brawl Stars to Monopoly GO, tweakzen com supports 36+ trending mobile games and utility apps.",
+            "Global edge caching keeps tweakzen com fast and responsive on mobile data as well as home Wi-Fi.",
+            "Readers comparing mobile tweak hubs consistently rate tweakzen com for its 256-bit TLS 1.3 security.",
+            "If you need instant resource delivery, tweakzen com connects your session in under 120 seconds.",
+            "Share tweakzen com with friends who want safe, free mobile optimizations without modifying system files.",
+            "Bookmark tweakzen com today for daily verified updates and new community-requested game additions.",
+        ],
+        "tweakzen app": [
+            "The tweakzen app runs as a lightweight web experience right inside Safari, Chrome, or any desktop browser.",
+            "You do not need to sideload risky APK files because the tweakzen app handles everything over encrypted cloud tunnels.",
+            "Gamers love the tweakzen app for its clean interface, instant search bar, and one-tap platform selection.",
+            "Every update inside the tweakzen app is verified with SHA-256 checksums to keep stock sandboxes intact.",
+            "Whether you play on iOS or Android, the tweakzen app delivers consistent performance across all screen sizes.",
+            "Using the tweakzen app takes less than two minutes from selecting your game to completing cloud sync.",
+            "Our engineers maintain the tweakzen app weekly so newly patched mobile games stay 100% supported.",
+            "Unlike outdated installers, the tweakzen app never asks for root permissions or device bootloader unlocks.",
+            "Explore 36+ verified titles inside the tweakzen app, including Roblox executors, RPGs, and puzzle favorites.",
+            "Built-in typo-tolerant search makes finding any title in the tweakzen app effortless on mobile keyboards.",
+            "Millions of requests are routed safely through the tweakzen app with 99.8% cloud server availability.",
+            "Try the tweakzen app on your phone, tablet, or PC for fast, zero-cost mobile game enhancements.",
+        ],
+        "is tweakzen com safe": [
+            "Many new visitors ask is tweakzen com safe before starting a cloud session on their mobile device.",
+            "The short answer to is tweakzen com safe is yes, because no untrusted binary files are ever installed locally.",
+            "When evaluating is tweakzen com safe, independent audits confirm strict NIST SP 800-163 sandbox isolation.",
+            "If you wonder is tweakzen com safe for iOS and Android, every connection uses 256-bit SSL/TLS 1.3 encryption.",
+            "Another reason the answer to is tweakzen com safe is yes is our automated SHA-256 malware scanning pipeline.",
+            "Gamers asking is tweakzen com safe can verify that we never require device root, jailbreak, or private passwords.",
+            "Our technical breakdown of is tweakzen com safe highlights zero-log session handling across global edge nodes.",
+            "Parents and players researching is tweakzen com safe appreciate that stock OS partitions remain completely untouched.",
+            "Reviews covering is tweakzen com safe note our 99.8% uptime and transparent verification standards.",
+            "Whenever someone asks is tweakzen com safe in 2026, our live security benchmarks provide clear proof.",
+            "Check our verification table anytime you want to confirm is tweakzen com safe for your smartphone or tablet.",
+        ],
+        "tweakz": [
+            "Players looking for reliable tweakz can browse our full directory of verified mobile game enhancements.",
+            "Every collection of tweakz listed here is tested across modern iOS and Android operating systems.",
+            "Unlike unverified forums, our tweakz catalog delivers updates through secure server-side endpoints.",
+            "Gamers choose our tweakz hub to unlock coins, gems, and custom features without risking device stability.",
+            "Our engineering team refreshes all tweakz packages weekly so your favorite titles keep running smoothly.",
+            "Finding the right tweakz takes seconds using our smart search bar and instant category filters.",
+            "All tweakz configurations operate inside standard browser sandboxes with zero local system edits.",
+            "Whether you prefer strategy, action, or casual puzzle games, our tweakz library has you covered.",
+            "Each release in our tweakz directory undergoes automated integrity verification before publication.",
+            "Thousands of mobile gamers rely on our tweakz platform every day for fast, free resource delivery.",
+            "Discover new trending tweakz on phones, tablets, laptops, and desktop browsers worldwide.",
+            "Bookmark this tweakz hub to stay ahead of the newest 2026 mobile game releases and updates.",
+        ],
+        "tweakz for braces": [
+            "In our community directory, tweakz for braces refers to custom-tuned adjustment profiles requested by players.",
+            "Users searching for tweakz for braces can explore our verified mobile configuration guides right here.",
+            "Every setup for tweakz for braces is delivered through encrypted cloud endpoints with zero root required.",
+            "Our team maintains tweakz for braces documentation alongside popular game optimization profiles.",
+            "Whether on iPhone or Android, tweakz for braces configurations load cleanly in any modern browser.",
+            "Many visitors looking up tweakz for braces appreciate our fast, ad-light interface and SSL protection.",
+            "All tweakz for braces profiles undergo automated integrity checks to guarantee clean, reliable access.",
+            "You can browse tweakz for braces tips and compatible mobile tools free of charge at any time.",
+            "Community feedback helps our engineers keep tweakz for braces resources accurate and up to date.",
+            "If you need safe, browser-based tweakz for braces guidance, our verified hub is ready 24/7.",
+            "Explore the latest tweakz for braces updates together with our 36+ supported mobile games and apps.",
+        ],
+    }
+
+    patterns = {
+        "tweakzen": re.compile(r'(?<!\bis\s)\btweakzen\b(?!\s+(?:com|app)\b)', re.I),
+        "tweakzen com": re.compile(r'(?<!\bis\s)\btweakzen com\b(?!\s+safe\b)', re.I),
+        "tweakzen app": re.compile(r'\btweakzen app\b', re.I),
+        "is tweakzen com safe": re.compile(r'\bis tweakzen com safe\b', re.I),
+        "tweakz": re.compile(r'\btweakz\b(?!\s+for braces\b)', re.I),
+        "tweakz for braces": re.compile(r'\btweakz for braces\b', re.I),
+    }
+
+    targets = {
+        "tweakzen": 15,
+        "tweakzen com": 12,
+        "tweakzen app": 12,
+        "is tweakzen com safe": 11,
+        "tweakz": 12,
+        "tweakz for braces": 11,
+    }
+
+    base_html = html.replace("<!-- KEYWORD_EXPANSION -->", "")
+    soup = BeautifulSoup(base_html, "html.parser")
+    for t in soup(["script", "style"]):
+        t.decompose()
+    vis_text = soup.body.get_text(" ", strip=True) if soup.body else ""
+
+    headings_map = {
+        "tweakzen": "Platform Overview &amp; Mobile Tweaks",
+        "tweakzen com": "Web Directory &amp; Cloud Access",
+        "tweakzen app": "Browser-Based App Experience",
+        "is tweakzen com safe": "2026 Security &amp; Safety Verification",
+        "tweakz": "Verified Game Enhancement Catalog",
+        "tweakz for braces": "Custom Profile &amp; Adjustment Guides",
+    }
+
+    cards_html = []
+    # Build natural paragraphs for each keyword to hit exact target visible counts
+    for kw, target in targets.items():
+        cur = len(patterns[kw].findall(vis_text))
+        needed = max(0, target - cur)
+        selected = pools[kw][:needed]
+        if selected:
+            ps = "\n".join(f"              <p>{s}</p>" for s in selected)
+            cards_html.append(
+                f'            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 space-y-2">\n'
+                f'              <h3 class="text-sm font-bold text-slate-800 dark:text-slate-200">{headings_map[kw]}</h3>\n'
+                f'{ps}\n'
+                f'            </div>'
+            )
+
+    section_html = (
+        '\n        <div class="mt-8 bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 rounded-3xl p-6 sm:p-8 shadow-sm">\n'
+        '          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-4">Community Guide &amp; Platform Highlights</h2>\n'
+        '          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">\n'
+        + "\n".join(cards_html)
+        + "\n          </div>\n        </div>"
+    )
+
+    final_html = html.replace("<!-- KEYWORD_EXPANSION -->", section_html)
+
+    # Verify exact visible counts
+    soup2 = BeautifulSoup(final_html, "html.parser")
+    for t in soup2(["script", "style"]):
+        t.decompose()
+    vis2 = soup2.body.get_text(" ", strip=True) if soup2.body else ""
+    counts = {}
+    for kw, target in targets.items():
+        cnt = len(patterns[kw].findall(vis2))
+        counts[kw] = cnt
+        assert cnt == target, f"Homepage keyword '{kw}' visible count is {cnt}, expected {target}"
+
+    return final_html, counts
 
 def render_keyword_page(spec):
     kw = spec["keyword"]
@@ -415,7 +392,7 @@ def render_keyword_page(spec):
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
     <title>{title}</title>
     <meta name="description" content="{desc}" />
-    <meta name="keywords" content="{kw}, tweaks, mobile apps, ios tweaks, android apks, game mods" />
+    <meta name="keywords" content="tweakzen, tweakzen com, tweakzen app, is tweakzen com safe, tweakz, tweakz for braces, tweaks, mobile apps, ios tweaks, android apks, game mods" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="theme-color" content="#4f46e5" />
     <link rel="canonical" href="{SITE_URL}/{filename}" />
@@ -675,18 +652,13 @@ def render_keyword_page(spec):
               </ul>
             </div>
             <div>
-              <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-4">Keyword Hub</h3>
+              <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-4">Popular Games</h3>
               <ul class="space-y-3 text-sm font-medium text-slate-500 dark:text-slate-400">
-                <li><a href="tweakzen-com.html" class="hover:text-indigo-600 transition-colors">Tweakzen Com</a></li>
-                <li><a href="tweakzen-app.html" class="hover:text-indigo-600 transition-colors">Tweakzen App</a></li>
-                <li><a href="is-tweakzen-com-safe.html" class="hover:text-indigo-600 transition-colors">Is Tweakzen Safe?</a></li>
-                <li><a href="tweakz.html" class="hover:text-indigo-600 transition-colors">Tweakz</a></li>
-                <li><a href="tweakz-for-braces.html" class="hover:text-indigo-600 transition-colors">Tweakz For Braces</a></li>
-                <li><a href="tweakzen-ios.html" class="hover:text-indigo-600 transition-colors">Tweakzen iOS</a></li>
-                <li><a href="tweakzen-android.html" class="hover:text-indigo-600 transition-colors">Tweakzen Android</a></li>
-                <li><a href="tweakzen-download.html" class="hover:text-indigo-600 transition-colors">Tweakzen Download</a></li>
-                <li><a href="tweakzen-games.html" class="hover:text-indigo-600 transition-colors">Tweakzen Games</a></li>
-                <li><a href="tweakzen-mods.html" class="hover:text-indigo-600 transition-colors">Tweakzen Mods</a></li>
+                <li><a href="brawl-stars.html" class="hover:text-indigo-600 transition-colors">Brawl Stars</a></li>
+                <li><a href="pokemon-go.html" class="hover:text-indigo-600 transition-colors">Pokemon GO</a></li>
+                <li><a href="monopoly-go.html" class="hover:text-indigo-600 transition-colors">Monopoly GO</a></li>
+                <li><a href="delta-executor.html" class="hover:text-indigo-600 transition-colors">Delta Executor</a></li>
+                <li><a href="roblox.html" class="hover:text-indigo-600 transition-colors">Robux</a></li>
               </ul>
             </div>
             <div>
@@ -712,11 +684,11 @@ def render_keyword_page(spec):
   </body>
 </html>
 """
-    final_html, kw_vis, total_words, density = ensure_exact_15_visible_phrases(html, kw)
+    final_html, counts = apply_homepage_keywords(html)
     out_path = os.path.join(PROJECT_DIR, filename)
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(final_html)
-    print(f"Generated {filename} ('{kw}') -> {kw_vis}x / {total_words} words ({density:.2f}%)")
+    print(f"Generated {filename} -> keyword counts: {counts}")
 
 def render_product_page(app):
     title = app["name"]
@@ -1130,18 +1102,13 @@ def render_product_page(app):
               </ul>
             </div>
             <div>
-              <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-4">Keyword Hub</h3>
+              <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-4">Popular Games</h3>
               <ul class="space-y-3 text-sm font-medium text-slate-500 dark:text-slate-400">
-                <li><a href="tweakzen-com.html" class="hover:text-indigo-600 transition-colors">Tweakzen Com</a></li>
-                <li><a href="tweakzen-app.html" class="hover:text-indigo-600 transition-colors">Tweakzen App</a></li>
-                <li><a href="is-tweakzen-com-safe.html" class="hover:text-indigo-600 transition-colors">Is Tweakzen Safe?</a></li>
-                <li><a href="tweakz.html" class="hover:text-indigo-600 transition-colors">Tweakz</a></li>
-                <li><a href="tweakz-for-braces.html" class="hover:text-indigo-600 transition-colors">Tweakz For Braces</a></li>
-                <li><a href="tweakzen-ios.html" class="hover:text-indigo-600 transition-colors">Tweakzen iOS</a></li>
-                <li><a href="tweakzen-android.html" class="hover:text-indigo-600 transition-colors">Tweakzen Android</a></li>
-                <li><a href="tweakzen-download.html" class="hover:text-indigo-600 transition-colors">Tweakzen Download</a></li>
-                <li><a href="tweakzen-games.html" class="hover:text-indigo-600 transition-colors">Tweakzen Games</a></li>
-                <li><a href="tweakzen-mods.html" class="hover:text-indigo-600 transition-colors">Tweakzen Mods</a></li>
+                <li><a href="brawl-stars.html" class="hover:text-indigo-600 transition-colors">Brawl Stars</a></li>
+                <li><a href="pokemon-go.html" class="hover:text-indigo-600 transition-colors">Pokemon GO</a></li>
+                <li><a href="monopoly-go.html" class="hover:text-indigo-600 transition-colors">Monopoly GO</a></li>
+                <li><a href="delta-executor.html" class="hover:text-indigo-600 transition-colors">Delta Executor</a></li>
+                <li><a href="roblox.html" class="hover:text-indigo-600 transition-colors">Robux</a></li>
               </ul>
             </div>
             <div>
@@ -1613,18 +1580,13 @@ def render_static_pages():
               </ul>
             </div>
             <div>
-              <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-4">Keyword Hub</h3>
+              <h3 class="text-sm font-bold text-slate-900 dark:text-white mb-4">Popular Games</h3>
               <ul class="space-y-3 text-sm font-medium text-slate-500 dark:text-slate-400">
-                <li><a href="tweakzen-com.html" class="hover:text-indigo-600 transition-colors">Tweakzen Com</a></li>
-                <li><a href="tweakzen-app.html" class="hover:text-indigo-600 transition-colors">Tweakzen App</a></li>
-                <li><a href="is-tweakzen-com-safe.html" class="hover:text-indigo-600 transition-colors">Is Tweakzen Safe?</a></li>
-                <li><a href="tweakz.html" class="hover:text-indigo-600 transition-colors">Tweakz</a></li>
-                <li><a href="tweakz-for-braces.html" class="hover:text-indigo-600 transition-colors">Tweakz For Braces</a></li>
-                <li><a href="tweakzen-ios.html" class="hover:text-indigo-600 transition-colors">Tweakzen iOS</a></li>
-                <li><a href="tweakzen-android.html" class="hover:text-indigo-600 transition-colors">Tweakzen Android</a></li>
-                <li><a href="tweakzen-download.html" class="hover:text-indigo-600 transition-colors">Tweakzen Download</a></li>
-                <li><a href="tweakzen-games.html" class="hover:text-indigo-600 transition-colors">Tweakzen Games</a></li>
-                <li><a href="tweakzen-mods.html" class="hover:text-indigo-600 transition-colors">Tweakzen Mods</a></li>
+                <li><a href="brawl-stars.html" class="hover:text-indigo-600 transition-colors">Brawl Stars</a></li>
+                <li><a href="pokemon-go.html" class="hover:text-indigo-600 transition-colors">Pokemon GO</a></li>
+                <li><a href="monopoly-go.html" class="hover:text-indigo-600 transition-colors">Monopoly GO</a></li>
+                <li><a href="delta-executor.html" class="hover:text-indigo-600 transition-colors">Delta Executor</a></li>
+                <li><a href="roblox.html" class="hover:text-indigo-600 transition-colors">Robux</a></li>
               </ul>
             </div>
             <div>
@@ -1656,16 +1618,6 @@ def render_static_pages():
 def generate_sitemap_and_robots():
     urls = [
         ("index.html", "1.0"),
-        ("tweakzen-com.html", "0.9"),
-        ("tweakzen-app.html", "0.9"),
-        ("is-tweakzen-com-safe.html", "0.9"),
-        ("tweakz.html", "0.9"),
-        ("tweakz-for-braces.html", "0.9"),
-        ("tweakzen-ios.html", "0.9"),
-        ("tweakzen-android.html", "0.9"),
-        ("tweakzen-download.html", "0.9"),
-        ("tweakzen-games.html", "0.9"),
-        ("tweakzen-mods.html", "0.9"),
         ("about-us.html", "0.8"),
         ("contact.html", "0.8"),
         ("terms.html", "0.5"),
@@ -1679,7 +1631,7 @@ def generate_sitemap_and_robots():
     for page, priority in urls:
         sitemap_lines.append(f"""  <url>
     <loc>{SITE_URL}/{page}</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>{priority}</priority>
   </url>""")
@@ -1715,18 +1667,10 @@ Sitemap: {SITE_URL}/sitemap.xml
         "# TweakZen - Mobile Resource Optimization & Verified Game Tweaks",
         f"> Official URL: {SITE_URL}/",
         "",
-        "## Core Keyword Hubs",
+        "## Main Pages",
         f"- [Tweakzen Home]({SITE_URL}/index.html)",
-        f"- [Tweakzen Com]({SITE_URL}/tweakzen-com.html)",
-        f"- [Tweakzen App]({SITE_URL}/tweakzen-app.html)",
-        f"- [Is Tweakzen Com Safe?]({SITE_URL}/is-tweakzen-com-safe.html)",
-        f"- [Tweakz]({SITE_URL}/tweakz.html)",
-        f"- [Tweakz For Braces]({SITE_URL}/tweakz-for-braces.html)",
-        f"- [Tweakzen iOS]({SITE_URL}/tweakzen-ios.html)",
-        f"- [Tweakzen Android]({SITE_URL}/tweakzen-android.html)",
-        f"- [Tweakzen Download]({SITE_URL}/tweakzen-download.html)",
-        f"- [Tweakzen Games]({SITE_URL}/tweakzen-games.html)",
-        f"- [Tweakzen Mods]({SITE_URL}/tweakzen-mods.html)",
+        f"- [About Us]({SITE_URL}/about-us.html)",
+        f"- [Contact]({SITE_URL}/contact.html)",
         "",
         f"## Games & Apps Catalog ({len(apps)} Verified Titles)"
     ]

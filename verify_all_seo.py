@@ -12,17 +12,7 @@ with open(os.path.join(PROJECT_DIR, "data", "apps.json"), "r", encoding="utf-8")
 
 # Page definitions
 keyword_pages = {
-    "index.html": "tweakzen",
-    "tweakzen-com.html": "tweakzen com",
-    "tweakzen-app.html": "tweakzen app",
-    "is-tweakzen-com-safe.html": "is tweakzen com safe",
-    "tweakz.html": "tweakz",
-    "tweakz-for-braces.html": "tweakz for braces",
-    "tweakzen-ios.html": "tweakzen ios",
-    "tweakzen-android.html": "tweakzen android",
-    "tweakzen-download.html": "tweakzen download",
-    "tweakzen-games.html": "tweakzen games",
-    "tweakzen-mods.html": "tweakzen mods"
+    "index.html": "tweakzen"
 }
 
 product_pages = {f"{a['slug']}.html": a["name"] for a in apps}
@@ -187,19 +177,38 @@ for filename in all_pages:
     elif filename in product_pages:
         target_kw = product_pages[filename]
 
+    if filename == "index.html":
+        soup_vis = BeautifulSoup(html, "html.parser")
+        for tag in soup_vis(["script", "style"]):
+            tag.decompose()
+        vis_text = soup_vis.body.get_text(" ", strip=True) if soup_vis.body else soup_vis.get_text(" ", strip=True)
+        hp_checks = {
+            "tweakzen": (re.compile(r'(?<!\bis\s)\btweakzen\b(?!\s+(?:com|app)\b)', re.I), 15, 15),
+            "tweakzen com": (re.compile(r'(?<!\bis\s)\btweakzen com\b(?!\s+safe\b)', re.I), 11, 12),
+            "tweakzen app": (re.compile(r'\btweakzen app\b', re.I), 11, 12),
+            "is tweakzen com safe": (re.compile(r'\bis tweakzen com safe\b', re.I), 11, 12),
+            "tweakz": (re.compile(r'\btweakz\b(?!\s+for braces\b)', re.I), 11, 12),
+            "tweakz for braces": (re.compile(r'\btweakz for braces\b', re.I), 11, 12),
+        }
+        for kw_name, (kw_pat, lo, hi) in hp_checks.items():
+            cnt = len(kw_pat.findall(vis_text))
+            if not (lo <= cnt <= hi):
+                errors.append(f"[index.html] Keyword '{kw_name}' visible count is {cnt}, expected {lo}-{hi}!")
+
     if target_kw:
         lead_b = r'\b' if re.match(r'^\w', target_kw) else ''
         trail_b = r'\b' if re.search(r'\w$', target_kw) else ''
         pat = lead_b + re.escape(target_kw) + trail_b
 
-        soup_vis = BeautifulSoup(html, "html.parser")
-        for tag in soup_vis(["script", "style"]):
-            tag.decompose()
-        vis_text = soup_vis.body.get_text(" ", strip=True) if soup_vis.body else soup_vis.get_text(" ", strip=True)
-        total_words = len(re.findall(r'\b\w+\b', vis_text))
-        kw_vis = len(re.findall(pat, vis_text, re.IGNORECASE))
-        if kw_vis != 15:
-            errors.append(f"[{filename}] Keyword '{target_kw}' visible count is {kw_vis}, expected EXACTLY 15!")
+        if filename != "index.html":
+            soup_vis = BeautifulSoup(html, "html.parser")
+            for tag in soup_vis(["script", "style"]):
+                tag.decompose()
+            vis_text = soup_vis.body.get_text(" ", strip=True) if soup_vis.body else soup_vis.get_text(" ", strip=True)
+            total_words = len(re.findall(r'\b\w+\b', vis_text))
+            kw_vis = len(re.findall(pat, vis_text, re.IGNORECASE))
+            if kw_vis != 15:
+                errors.append(f"[{filename}] Keyword '{target_kw}' visible count is {kw_vis}, expected EXACTLY 15!")
 
         # Verify presence in critical tags:
         t_text = title_tag.get_text() if title_tag else ""
